@@ -47,13 +47,12 @@ MonoBehaviour:
   standardDebrisPrefab: {fileID: 5909556518544624226, guid: 2c01e3a8458f06242942eb29638e0811, type: 3}
   quickMeteorPrefab: {fileID: 4782543511768409042, guid: e4dcb38bb1ed66b41927047eef602332, type: 3}
   laserPrefab: {fileID: 777617335592542259, guid: 8c75e13269b7ed54cbeb962933c82aa9, type: 3}
+  blackHolePrefab: {fileID: 310210006129290162, guid: eff9b4667a0810548b2bf472f5bd1c91, type: 3}
   healthPickupPrefab: {fileID: 3294295150610836213, guid: 025f49cacb56d974c8a08cccb6baa1b5, type: 3}
   shieldPickupPrefab: {fileID: 1056294226576800401, guid: 04c4cb96c68b08647b5cbc81e4a8fd62, type: 3}
+  empPickupPrefab: {fileID: 0}
   minPickupSpawnTime: 6
   maxPickupSpawnTime: 12
-  uiManager: {fileID: 0}
-  currentWave: 1
-  waveDuration: 12
-  boundX: 40
-  boundY: 40
+  boundX: 35
+  boundY: 35
   minSpawnDistanceFromPlayer: 4

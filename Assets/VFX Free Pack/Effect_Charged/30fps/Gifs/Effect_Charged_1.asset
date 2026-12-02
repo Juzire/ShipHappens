@@ -1,0 +1,175 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6940cdda447048efa58605bd546f9920, type: 3}
+  m_Name: Effect_Charged_1
+  m_EditorClassIdentifier: GifForUnity::GifImporter.Gif
+  Frames:
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: a5b86151ca034f340ae791094d726325, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: dd10ae591ab72af46bd4f31c208c0c3f, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: d2d26216d65b1804ab5b2aa9ae5ed77c, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: b046e8da13275944f97ca210bebfbe22, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: f922b214cad773647beacee22dee8bb3, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: f2c2834962ee37b4e8b6a0560719c34b, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: b70604b829ca9dd42aa06c5791f0ce9b, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 0bc4d10a82f58e04aa6cd8af47ec0561, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 56a3ad0ffe12b3c47b26fff3eb5b7430, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 53b0fa57cdff6ba439eeed51391595df, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 3cd987fc6fce5924b906110db91b035b, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 6d73dcd761c6eb8419d5088ac2fb329f, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 80bbc6f120a04c144959ea745d6e5153, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 3d12ff606bbdaad4895092d8cb3c86cf, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: a8552d2de84b2bf4a9dee48c33bc3ac2, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 232e24082237ea845aec364d24eab288, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 7d42c082c37cf9c4b92ccecf285c0161, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 2e85c93de91a78b4eac7b15b971c79fc, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: d687d73e7594605488548325c42e161e, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 235409e7b1d6eb7409a5874ba7e9a433, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: ebb317b26486c8e4bac6c2612c175bda, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 29c66dcfecc38d246a3ad67b6ccf1ecb, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 5a79aa5bde2dcfa41a65ec4bfedc33d6, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 002634772c7f23d42bafff6f0bf36f3b, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 6a23499d1793f9c4280f6f9742642fe1, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: d395e147a9297194895326964ba69abf, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 416bec8cfdc714f4389df03196663c4a, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: a4ff35aa0aa6bc64399b05702a4a5d2d, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 71fefdd86a74b5244aab25762b8eb074, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 462161ab8fd4c724585c5e6a92b18e4d, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 0cfbef0543aa6ad4c8f707a7fc65e1e6, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: ce308c1bff2bfd341a233eb14cde5ed0, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 061dde85b6a974940a287a3b91c2853e, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 44a80988c0bd48642916c1937d558eb4, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: eab7558bd4de3a440998d931973a96bd, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 688961c0630d3aa4a9d782926eead086, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: f582c7fdd70d0d94e8ea1637d47b8835, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 90b8c97a2eef8ce4ebf233b0caa5dc67, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: ee9610a2809c33c4887bafecb3ff3bad, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 3deefc14323de5e47ae6224d21db8e62, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: c3e4de8dc2e235d42ab1bba4dd249b3a, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: b1e569586d89edf42b1fc834cd1108c9, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 4fd63e82d34d9c644afdf280919c221e, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 190898f731a0fa74e8053a56725d683f, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: ef31781520c349f42851bfe2bedf8c44, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 38b70aacbdeb66741ae77f011618c036, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 14f7c8c9f950f2847849169c1da453d4, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: b6a1023a7d6e52c47a7941266ac3bbc5, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 3dff42862adcf3e449d1b57e53498dbf, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 38e85740dd1253142b3ef89ede921a84, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 20e0f3c4433a3e148831ae2422329896, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 359dfd2731d5215448bc8f5084dcad88, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 2de79f821cc40ad488d087bb0eed0bd4, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: eaa081ded4003b342a04c02ed87a684b, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 3692ad7e8cd1d7040b3c089f742e3ece, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 63613185558d5b74ea99416fd0b6a933, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 7164164669594ee4e8de03208fada685, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 740deba1da93e7d42beef665913232b1, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: e60b9fab8fd68cf458331e45a789745c, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: a74765af6c162974e97dcf8111c2bdb9, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: d0126c19944fe274490c9a48f450a49f, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 9761cfd2445975b4bb84c12d326f323c, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: e887f69a844e2ae40b68e24e5d74c208, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: e1afc3a2b8f3bea4684e5c90a5eb9a36, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: d9740521fe637814393608576e5dd475, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 6d5549188a85f4f46aa000fb561e8401, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: d134bde478b24724fa44dce13b2a1e57, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: d7d876da37e40924b96209d3c2649a70, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 791d8173f351f3e48bb0bd2158801f2e, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 359474960e8244949a678520177f775f, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: c8c851d0d00030a4a9f019d5ff78f1aa, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 7b35d29eba7e4814bbc019011a6afdfb, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: c98fc9a5db7d90b4682898fece403490, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: bc3a492ad7950cf4d98a81864e3587a3, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 1e44e30def7c86041a013ba7bd5c6c21, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: e8a109ca1d3088345b722224480070a6, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 3b54de9902a74fe4db18ffb7f236a997, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 30bfdbea9e3c3a04b8b07fc6d58c4413, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 61c727ab1e18de649a16ca9f8876bd62, type: 3}
+  - DelayInMs: 20
+    Sprite: {fileID: 21300000, guid: 86e5840ab045cef44b98543a4af9ac67, type: 3}

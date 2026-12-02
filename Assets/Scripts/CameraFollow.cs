@@ -10,9 +10,13 @@ public class CameraFollow : MonoBehaviour
     [SerializeField] private float smoothSpeed = 5f;
 
     [Header("Dynamic Zoom Settings (Co-Op)")]
-    [SerializeField] private float minZoom = 5f;          
-    [SerializeField] private float maxZoom = 12f;         
-    [SerializeField] private float defaultSoloZoom = 6f;  
+    [SerializeField] private float soloZoom = 8f;
+    [SerializeField] private float minCoOpZoom = 7f;
+    [SerializeField] private float maxCoOpZoom = 13f;
+
+    [Header("Arena Bounds")]
+    [SerializeField] private float arenaBoundX = 35f;
+    [SerializeField] private float arenaBoundY = 35f;
 
     private Camera cam;
     private Transform currentTarget;
@@ -22,87 +26,49 @@ public class CameraFollow : MonoBehaviour
 
     private void Awake()
     {
-        if (Instance == null)
-        {
-            Instance = this;
-        }
-        else
-        {
-            Destroy(gameObject);
-        }
+        if (Instance == null) Instance = this;
+        else Destroy(gameObject);
 
         cam = GetComponent<Camera>();
     }
 
     private void LateUpdate()
     {
-        if (isCoOp)
-        {
-            HandleCoOpTrackingAndZoom();
-        }
-        else
-        {
-            HandleSoloTrackingAndZoom();
-        }
-    }
+        if (cam == null) return;
 
-    private void HandleSoloTrackingAndZoom()
-    {
-        if (currentTarget != null && currentTarget.gameObject.activeInHierarchy)
-        {
-            Vector3 targetPosition = currentTarget.position + offset;
-            transform.position = Vector3.Lerp(transform.position, targetPosition, smoothSpeed * Time.deltaTime);
+        Vector3 targetPosition = transform.position;
+        float targetZoom = soloZoom;
 
-            if (cam != null)
-            {
-                cam.orthographicSize = Mathf.Lerp(cam.orthographicSize, defaultSoloZoom, smoothSpeed * Time.deltaTime);
-            }
-        }
-        else
-        {
-            FindActivePlayer();
-        }
-    }
-
-    private void HandleCoOpTrackingAndZoom()
-    {
-        if (target1 != null && target1.gameObject.activeInHierarchy && target2 != null && target2.gameObject.activeInHierarchy)
+        if (isCoOp && target1 != null && target1.gameObject.activeInHierarchy && target2 != null && target2.gameObject.activeInHierarchy)
         {
             Vector3 midpoint = (target1.position + target2.position) / 2f;
-            Vector3 targetPosition = midpoint + offset;
-            transform.position = Vector3.Lerp(transform.position, targetPosition, smoothSpeed * Time.deltaTime);
-
-            if (cam != null)
-            {
-                float distance = Vector3.Distance(target1.position, target2.position);
-                float targetZoom = Mathf.Clamp(distance / 2f + minZoom, minZoom, maxZoom);
-                cam.orthographicSize = Mathf.Lerp(cam.orthographicSize, targetZoom, smoothSpeed * Time.deltaTime);
-            }
-        }
-        else if (target1 != null && target1.gameObject.activeInHierarchy)
-        {
-            Vector3 targetPosition = target1.position + offset;
-            transform.position = Vector3.Lerp(transform.position, targetPosition, smoothSpeed * Time.deltaTime);
-
-            if (cam != null)
-            {
-                cam.orthographicSize = Mathf.Lerp(cam.orthographicSize, defaultSoloZoom, smoothSpeed * Time.deltaTime);
-            }
-        }
-        else if (target2 != null && target2.gameObject.activeInHierarchy)
-        {
-            Vector3 targetPosition = target2.position + offset;
-            transform.position = Vector3.Lerp(transform.position, targetPosition, smoothSpeed * Time.deltaTime);
-
-            if (cam != null)
-            {
-                cam.orthographicSize = Mathf.Lerp(cam.orthographicSize, defaultSoloZoom, smoothSpeed * Time.deltaTime);
-            }
+            targetPosition = midpoint + offset;
+            float distance = Vector3.Distance(target1.position, target2.position);
+            targetZoom = Mathf.Clamp(distance / 2f + minCoOpZoom, minCoOpZoom, maxCoOpZoom);
         }
         else
         {
             FindActivePlayer();
+            if (currentTarget != null && currentTarget.gameObject.activeInHierarchy)
+            {
+                targetPosition = currentTarget.position + offset;
+                targetZoom = soloZoom;
+            }
         }
+        cam.orthographicSize = Mathf.Lerp(cam.orthographicSize, targetZoom, smoothSpeed * Time.deltaTime);
+
+        float vertExtent = cam.orthographicSize;
+        float horzExtent = vertExtent * cam.aspect;
+
+        float minCamX = -arenaBoundX + horzExtent;
+        float maxCamX = arenaBoundX - horzExtent;
+        float minCamY = -arenaBoundY + vertExtent;
+        float maxCamY = arenaBoundY - vertExtent;
+
+        targetPosition.x = Mathf.Clamp(targetPosition.x, minCamX, maxCamX);
+        targetPosition.y = Mathf.Clamp(targetPosition.y, minCamY, maxCamY);
+
+        transform.position = Vector3.Lerp(transform.position, targetPosition, smoothSpeed * Time.deltaTime);
     }
 
     public void SetSoloTarget(Transform player)
@@ -121,10 +87,16 @@ public class CameraFollow : MonoBehaviour
     private void FindActivePlayer()
     {
         GameObject[] players = GameObject.FindGameObjectsWithTag("Player");
-        if (players.Length > 0)
+        if (players.Length >= 2)
         {
-            currentTarget = players[0].transform;
+            isCoOp = true;
+            target1 = players[0].transform;
+            target2 = players[1].transform;
+        }
+        else if (players.Length == 1)
+        {
             isCoOp = false;
+            currentTarget = players[0].transform;
         }
         else
         {

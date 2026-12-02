@@ -7,7 +7,7 @@ public class PlayerTagsUI : MonoBehaviour
     [SerializeField] private TextMeshProUGUI controlsTagText;
     [SerializeField] private Vector3 offset = new Vector3(0f, 2.2f, 0f); 
 
-    [Header("Custom Control Strings (Type Manually)")]
+    [Header("Custom Control Strings")]
     [TextArea]
     [SerializeField] private string player1Text = "WASD = Move | L-Shift = Dash";
     [TextArea]

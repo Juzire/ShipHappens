@@ -42,7 +42,12 @@ public class GameStartsCountdown : MonoBehaviour
 
         if (AudioManager.Instance != null)
         {
-            AudioManager.Instance.PlayGameplayBGM();
+            AudioManager.Instance.StartGameplayBGM();
+        }
+
+        if (GameUIManager.Instance != null)
+        {
+            GameUIManager.Instance.StartTimer();
         }
 
         if (waveSpawnerPrefab != null)

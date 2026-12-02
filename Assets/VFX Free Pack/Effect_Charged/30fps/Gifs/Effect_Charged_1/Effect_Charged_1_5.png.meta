@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: f922b214cad773647beacee22dee8bb3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9198990984071572638
+    second: Effect_Charged_1_5_0
+  - first:
+      213: 7498136901124723828
+    second: Effect_Charged_1_5_1
+  - first:
+      213: -2868346647403670030
+    second: Effect_Charged_1_5_2
+  - first:
+      213: 6465749179958442981
+    second: Effect_Charged_1_5_3
+  - first:
+      213: -2341523145938194035
+    second: Effect_Charged_1_5_4
+  - first:
+      213: 6025017775568392227
+    second: Effect_Charged_1_5_5
+  - first:
+      213: 253673396548222186
+    second: Effect_Charged_1_5_6
+  - first:
+      213: 7146472279842638697
+    second: Effect_Charged_1_5_7
+  - first:
+      213: -5290672787991557887
+    second: Effect_Charged_1_5_8
+  - first:
+      213: -934141055641727289
+    second: Effect_Charged_1_5_9
+  - first:
+      213: -998628381694273747
+    second: Effect_Charged_1_5_10
+  - first:
+      213: 1147291590532651175
+    second: Effect_Charged_1_5_11
+  - first:
+      213: -2599432809879745452
+    second: Effect_Charged_1_5_12
+  - first:
+      213: 178245291772702355
+    second: Effect_Charged_1_5_13
+  - first:
+      213: 1531787051378563687
+    second: Effect_Charged_1_5_14
+  - first:
+      213: 5546344478063066252
+    second: Effect_Charged_1_5_15
+  - first:
+      213: -5214336058525979655
+    second: Effect_Charged_1_5_16
+  - first:
+      213: 2503644855504869289
+    second: Effect_Charged_1_5_17
+  - first:
+      213: -7230008704214711871
+    second: Effect_Charged_1_5_18
+  - first:
+      213: 3698051465291282141
+    second: Effect_Charged_1_5_19
+  - first:
+      213: -1868456717975313213
+    second: Effect_Charged_1_5_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 249
+        width: 9
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2639466307e965080800000000000000
+      internalID: -9198990984071572638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_1
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 205
+        width: 8
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47499c4e8cbbe0860800000000000000
+      internalID: 7498136901124723828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_2
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 236
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f552dcdbe59138d0800000000000000
+      internalID: -2868346647403670030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_3
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 222
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb32364f94fab950800000000000000
+      internalID: 6465749179958442981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_4
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 228
+        width: 64
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81bffcca1d318fd0800000000000000
+      internalID: -2341523145938194035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_5
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 222
+        width: 46
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3201b26beb92d9350800000000000000
+      internalID: 6025017775568392227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_6
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 218
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec39323c9a358300800000000000000
+      internalID: 253673396548222186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_7
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 202
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96b4235ccae5d2360800000000000000
+      internalID: 7146472279842638697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 156
+        width: 28
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10900f86121c396b0800000000000000
+      internalID: -5290672787991557887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_9
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 144
+        width: 20
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cecd50c8a34903f0800000000000000
+      internalID: -934141055641727289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_10
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 186
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d275d7e17c82422f0800000000000000
+      internalID: -998628381694273747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_11
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 152
+        width: 29
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8dd7b7f9ffbef00800000000000000
+      internalID: 1147291590532651175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_12
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 192
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c4f9db1a5fcebd0800000000000000
+      internalID: -2599432809879745452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_13
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 174
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e6ff20621497200800000000000000
+      internalID: 178245291772702355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_14
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 139
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a56fc1530024510800000000000000
+      internalID: 1531787051378563687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_15
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 138
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8cf5e0cae298fc40800000000000000
+      internalID: 5546344478063066252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_16
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 131
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb6c044bf4f2a7b0800000000000000
+      internalID: -5214336058525979655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_17
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 104
+        width: 31
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a71a103bbbbeb220800000000000000
+      internalID: 2503644855504869289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_18
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 108
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1cc46c369d9ab90800000000000000
+      internalID: -7230008704214711871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_19
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 105
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6bccde63e125330800000000000000
+      internalID: 3698051465291282141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Charged_1_5_20
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 12
+        width: 84
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4a3e6b388e116e0800000000000000
+      internalID: -1868456717975313213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Effect_Charged_1_5_0: -9198990984071572638
+      Effect_Charged_1_5_1: 7498136901124723828
+      Effect_Charged_1_5_10: -998628381694273747
+      Effect_Charged_1_5_11: 1147291590532651175
+      Effect_Charged_1_5_12: -2599432809879745452
+      Effect_Charged_1_5_13: 178245291772702355
+      Effect_Charged_1_5_14: 1531787051378563687
+      Effect_Charged_1_5_15: 5546344478063066252
+      Effect_Charged_1_5_16: -5214336058525979655
+      Effect_Charged_1_5_17: 2503644855504869289
+      Effect_Charged_1_5_18: -7230008704214711871
+      Effect_Charged_1_5_19: 3698051465291282141
+      Effect_Charged_1_5_2: -2868346647403670030
+      Effect_Charged_1_5_20: -1868456717975313213
+      Effect_Charged_1_5_3: 6465749179958442981
+      Effect_Charged_1_5_4: -2341523145938194035
+      Effect_Charged_1_5_5: 6025017775568392227
+      Effect_Charged_1_5_6: 253673396548222186
+      Effect_Charged_1_5_7: 7146472279842638697
+      Effect_Charged_1_5_8: -5290672787991557887
+      Effect_Charged_1_5_9: -934141055641727289
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

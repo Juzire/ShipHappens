@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: 04e72c813a26c014c9e2ab9326e3ec97
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7672315306160126892
+    second: Effect_Hyperspeed_1_59_0
+  - first:
+      213: 1749925324263121707
+    second: Effect_Hyperspeed_1_59_1
+  - first:
+      213: -3461471497618754971
+    second: Effect_Hyperspeed_1_59_2
+  - first:
+      213: 2129154758794565985
+    second: Effect_Hyperspeed_1_59_3
+  - first:
+      213: 8794290150850589930
+    second: Effect_Hyperspeed_1_59_4
+  - first:
+      213: -7334625011242092811
+    second: Effect_Hyperspeed_1_59_5
+  - first:
+      213: 8051872210897951761
+    second: Effect_Hyperspeed_1_59_6
+  - first:
+      213: 1208351101200339648
+    second: Effect_Hyperspeed_1_59_7
+  - first:
+      213: -8422043670971335161
+    second: Effect_Hyperspeed_1_59_8
+  - first:
+      213: 1905998718569689289
+    second: Effect_Hyperspeed_1_59_9
+  - first:
+      213: -7966616610032936845
+    second: Effect_Hyperspeed_1_59_10
+  - first:
+      213: -7140535628368233413
+    second: Effect_Hyperspeed_1_59_11
+  - first:
+      213: 7203482998122715290
+    second: Effect_Hyperspeed_1_59_12
+  - first:
+      213: -913950123545030623
+    second: Effect_Hyperspeed_1_59_13
+  - first:
+      213: 5689165421572086926
+    second: Effect_Hyperspeed_1_59_14
+  - first:
+      213: -5701443785701388875
+    second: Effect_Hyperspeed_1_59_15
+  - first:
+      213: -2211788429640120619
+    second: Effect_Hyperspeed_1_59_16
+  - first:
+      213: 3969796899894619603
+    second: Effect_Hyperspeed_1_59_17
+  - first:
+      213: -4945525390989654394
+    second: Effect_Hyperspeed_1_59_18
+  - first:
+      213: 8101400762127845795
+    second: Effect_Hyperspeed_1_59_19
+  - first:
+      213: 4360258809746630298
+    second: Effect_Hyperspeed_1_59_20
+  - first:
+      213: -5796790275636480306
+    second: Effect_Hyperspeed_1_59_21
+  - first:
+      213: 8858499829993879696
+    second: Effect_Hyperspeed_1_59_22
+  - first:
+      213: -6377471463421705399
+    second: Effect_Hyperspeed_1_59_23
+  - first:
+      213: -906913313582338867
+    second: Effect_Hyperspeed_1_59_24
+  - first:
+      213: 6677600726394122244
+    second: Effect_Hyperspeed_1_59_25
+  - first:
+      213: -2890767082897094087
+    second: Effect_Hyperspeed_1_59_26
+  - first:
+      213: -4201571017475178373
+    second: Effect_Hyperspeed_1_59_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 503
+        width: 43
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4548883f0e5768590800000000000000
+      internalID: -7672315306160126892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 470
+        width: 514
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23e9289fcbf84810800000000000000
+      internalID: 1749925324263121707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_2
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 494
+        width: 194
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5627b48330266ffc0800000000000000
+      internalID: -3461471497618754971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_3
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 450
+        width: 514
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16958cde8f64c8d10800000000000000
+      internalID: 2129154758794565985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 405
+        width: 514
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae47a2d4c489b0a70800000000000000
+      internalID: 8794290150850589930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_5
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 396
+        width: 50
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6383ca96d263a90800000000000000
+      internalID: -7334625011242092811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_6
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 356
+        width: 514
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c596b7d1ffdbf60800000000000000
+      internalID: 8051872210897951761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_7
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 351
+        width: 265
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c29ff6acece4c010800000000000000
+      internalID: 1208351101200339648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 332
+        width: 514
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e3de437e3ee1b80800000000000000
+      internalID: -8422043670971335161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_9
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 349
+        width: 168
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c032b27cb7737a10800000000000000
+      internalID: 1905998718569689289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_10
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 315
+        width: 202
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3789241f664e07190800000000000000
+      internalID: -7966616610032936845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_11
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 289
+        width: 514
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c371d9da8b7ec90800000000000000
+      internalID: -7140535628368233413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 262
+        width: 153
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a989ba00f99e7f360800000000000000
+      internalID: 7203482998122715290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_13
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 240
+        width: 514
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1209ca7743ff053f0800000000000000
+      internalID: -913950123545030623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_14
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 227
+        width: 77
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c5d35fec9f3fe40800000000000000
+      internalID: 5689165421572086926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_15
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 220
+        width: 73
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd096e951760e0b0800000000000000
+      internalID: -5701443785701388875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_16
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 199
+        width: 473
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d64bfc44262e41e0800000000000000
+      internalID: -2211788429640120619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_17
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 172
+        width: 514
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd6aa06f3d871730800000000000000
+      internalID: 3969796899894619603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_18
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 160
+        width: 227
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68603620cd6fd5bb0800000000000000
+      internalID: -4945525390989654394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_19
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 121
+        width: 514
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a985b1f115fd6070800000000000000
+      internalID: 8101400762127845795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_20
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 73
+        width: 514
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9627bb2940c28c30800000000000000
+      internalID: 4360258809746630298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_21
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 104
+        width: 442
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6bf3ff4f9ad8fa0800000000000000
+      internalID: -5796790275636480306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_22
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 31
+        width: 307
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098b4a939a6bfea70800000000000000
+      internalID: 8858499829993879696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_23
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 52
+        width: 68
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9430f894e7bae77a0800000000000000
+      internalID: -6377471463421705399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_24
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 41
+        width: 308
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc2ad5752ff963f0800000000000000
+      internalID: -906913313582338867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_25
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 19
+        width: 224
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400bc903b7a9bac50800000000000000
+      internalID: 6677600726394122244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_26
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 3
+        width: 208
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ac68f67aee1e7d0800000000000000
+      internalID: -2890767082897094087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Hyperspeed_1_59_27
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 3
+        width: 128
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70c0d4ab6501b5c0800000000000000
+      internalID: -4201571017475178373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Effect_Hyperspeed_1_59_0: -7672315306160126892
+      Effect_Hyperspeed_1_59_1: 1749925324263121707
+      Effect_Hyperspeed_1_59_10: -7966616610032936845
+      Effect_Hyperspeed_1_59_11: -7140535628368233413
+      Effect_Hyperspeed_1_59_12: 7203482998122715290
+      Effect_Hyperspeed_1_59_13: -913950123545030623
+      Effect_Hyperspeed_1_59_14: 5689165421572086926
+      Effect_Hyperspeed_1_59_15: -5701443785701388875
+      Effect_Hyperspeed_1_59_16: -2211788429640120619
+      Effect_Hyperspeed_1_59_17: 3969796899894619603
+      Effect_Hyperspeed_1_59_18: -4945525390989654394
+      Effect_Hyperspeed_1_59_19: 8101400762127845795
+      Effect_Hyperspeed_1_59_2: -3461471497618754971
+      Effect_Hyperspeed_1_59_20: 4360258809746630298
+      Effect_Hyperspeed_1_59_21: -5796790275636480306
+      Effect_Hyperspeed_1_59_22: 8858499829993879696
+      Effect_Hyperspeed_1_59_23: -6377471463421705399
+      Effect_Hyperspeed_1_59_24: -906913313582338867
+      Effect_Hyperspeed_1_59_25: 6677600726394122244
+      Effect_Hyperspeed_1_59_26: -2890767082897094087
+      Effect_Hyperspeed_1_59_27: -4201571017475178373
+      Effect_Hyperspeed_1_59_3: 2129154758794565985
+      Effect_Hyperspeed_1_59_4: 8794290150850589930
+      Effect_Hyperspeed_1_59_5: -7334625011242092811
+      Effect_Hyperspeed_1_59_6: 8051872210897951761
+      Effect_Hyperspeed_1_59_7: 1208351101200339648
+      Effect_Hyperspeed_1_59_8: -8422043670971335161
+      Effect_Hyperspeed_1_59_9: 1905998718569689289
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

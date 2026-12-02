@@ -8,7 +8,7 @@ public class HazardMover : MonoBehaviour
     [SerializeField] private HazardType hazardType;
     [SerializeField] private float moveSpeed = 6f;
 
-    [Header("Rotation Settings (Optional)")]
+    [Header("Rotation Settings")]
     [SerializeField] private float asteroidSpinSpeed = 45f;
 
     private Vector2 moveDirection;

@@ -23,14 +23,15 @@ public class Pickup : MonoBehaviour
             PlayerController player = hitObject.GetComponent<PlayerController>();
             if (player != null)
             {
-                if (isHealthPickup)
-                {
-                    player.Heal(healAmount);
-                }
-                else
+                if (gameObject.name.ToLower().Contains("shield") || !isHealthPickup)
                 {
                     player.ActivateShieldPickup();
                 }
+                else
+                {
+                    player.Heal(healAmount);
+                }
+
                 AudioManager.Instance?.PlayPickupSFX();
             }
 

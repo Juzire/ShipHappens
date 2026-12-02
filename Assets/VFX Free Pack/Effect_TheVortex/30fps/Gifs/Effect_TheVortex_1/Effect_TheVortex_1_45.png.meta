@@ -1,0 +1,1196 @@
+fileFormatVersion: 2
+guid: 4511fe162f6aadc4eb6b75616a57efe9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6973903411163786241
+    second: Effect_TheVortex_1_45_0
+  - first:
+      213: -4148036798248036525
+    second: Effect_TheVortex_1_45_1
+  - first:
+      213: -3764047691403999911
+    second: Effect_TheVortex_1_45_2
+  - first:
+      213: 5926481313657497662
+    second: Effect_TheVortex_1_45_3
+  - first:
+      213: -4432929765206999119
+    second: Effect_TheVortex_1_45_4
+  - first:
+      213: 7127006280957822311
+    second: Effect_TheVortex_1_45_5
+  - first:
+      213: 5900291346195063538
+    second: Effect_TheVortex_1_45_6
+  - first:
+      213: 8745081669688555364
+    second: Effect_TheVortex_1_45_7
+  - first:
+      213: -3221752469112446668
+    second: Effect_TheVortex_1_45_8
+  - first:
+      213: 3155078869741398007
+    second: Effect_TheVortex_1_45_9
+  - first:
+      213: -8953947075138899456
+    second: Effect_TheVortex_1_45_10
+  - first:
+      213: 426525164499166478
+    second: Effect_TheVortex_1_45_11
+  - first:
+      213: -3015884096348511072
+    second: Effect_TheVortex_1_45_12
+  - first:
+      213: 4929927362160486745
+    second: Effect_TheVortex_1_45_13
+  - first:
+      213: -1013009556747258222
+    second: Effect_TheVortex_1_45_14
+  - first:
+      213: -8479411367180121310
+    second: Effect_TheVortex_1_45_15
+  - first:
+      213: 3450700871343036952
+    second: Effect_TheVortex_1_45_16
+  - first:
+      213: 8662804419738209204
+    second: Effect_TheVortex_1_45_17
+  - first:
+      213: 4403957542622897785
+    second: Effect_TheVortex_1_45_18
+  - first:
+      213: -6911998171185905735
+    second: Effect_TheVortex_1_45_19
+  - first:
+      213: -5782153982894155373
+    second: Effect_TheVortex_1_45_20
+  - first:
+      213: 5077778617054201012
+    second: Effect_TheVortex_1_45_21
+  - first:
+      213: 2090001509187083874
+    second: Effect_TheVortex_1_45_22
+  - first:
+      213: 224572330942588827
+    second: Effect_TheVortex_1_45_23
+  - first:
+      213: -4039212204031444313
+    second: Effect_TheVortex_1_45_24
+  - first:
+      213: -2488287698885603526
+    second: Effect_TheVortex_1_45_25
+  - first:
+      213: -1351822982425273688
+    second: Effect_TheVortex_1_45_26
+  - first:
+      213: 2655606364735796687
+    second: Effect_TheVortex_1_45_27
+  - first:
+      213: 2457266130392778915
+    second: Effect_TheVortex_1_45_28
+  - first:
+      213: -7944511988443340728
+    second: Effect_TheVortex_1_45_29
+  - first:
+      213: 6067895048039152099
+    second: Effect_TheVortex_1_45_30
+  - first:
+      213: 926380227958657964
+    second: Effect_TheVortex_1_45_31
+  - first:
+      213: -17474179287252486
+    second: Effect_TheVortex_1_45_32
+  - first:
+      213: -1425901582577583400
+    second: Effect_TheVortex_1_45_33
+  - first:
+      213: 1298117549810523116
+    second: Effect_TheVortex_1_45_34
+  - first:
+      213: -871495944399540752
+    second: Effect_TheVortex_1_45_35
+  - first:
+      213: -1579408516200399694
+    second: Effect_TheVortex_1_45_36
+  - first:
+      213: -3519758410759578315
+    second: Effect_TheVortex_1_45_37
+  - first:
+      213: -7981981511953472539
+    second: Effect_TheVortex_1_45_38
+  - first:
+      213: 2618987199894208776
+    second: Effect_TheVortex_1_45_39
+  - first:
+      213: -4290551433186261426
+    second: Effect_TheVortex_1_45_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_0
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 221
+        width: 60
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c6d40043848c060800000000000000
+      internalID: 6973903411163786241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_1
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 280
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3575d2d52863f66c0800000000000000
+      internalID: -4148036798248036525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_2
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 216
+        width: 87
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9554c34419a63cbc0800000000000000
+      internalID: -3764047691403999911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_3
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 263
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38ab8cda571f3250800000000000000
+      internalID: 5926481313657497662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_4
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 254
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bfb49e7dd11b72c0800000000000000
+      internalID: -4432929765206999119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_5
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 261
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7650878b37638e260800000000000000
+      internalID: 7127006280957822311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_6
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 245
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2a441e7bb02e150800000000000000
+      internalID: 5900291346195063538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_7
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 249
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467f095f175cc5970800000000000000
+      internalID: 8745081669688555364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_8
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 256
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431a05ce2390a43d0800000000000000
+      internalID: -3221752469112446668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_9
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 225
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7e645048719cb20800000000000000
+      internalID: 3155078869741398007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_10
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 250
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 002b2b043903db380800000000000000
+      internalID: -8953947075138899456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_11
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 236
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05ecb590625be500800000000000000
+      internalID: 426525164499166478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_12
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 181
+        width: 61
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a4a569a46d6526d0800000000000000
+      internalID: -3015884096348511072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_13
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 243
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 959ed06e0de9a6440800000000000000
+      internalID: 4929927362160486745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_14
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 227
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 296f000ec2111f1f0800000000000000
+      internalID: -1013009556747258222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_15
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 222
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22bc1d29944135a80800000000000000
+      internalID: -8479411367180121310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_16
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 235
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a588ee82a53ef20800000000000000
+      internalID: 3450700871343036952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_17
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 221
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb0e25e8b6783870800000000000000
+      internalID: 8662804419738209204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_18
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 197
+        width: 43
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976a0f54d000e1d30800000000000000
+      internalID: 4403957542622897785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_19
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 218
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf705ed846a310a0800000000000000
+      internalID: -6911998171185905735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_20
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 212
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399dbf47699a1cfa0800000000000000
+      internalID: -5782153982894155373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_21
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 210
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4079dbfb4e77640800000000000000
+      internalID: 5077778617054201012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_22
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 200
+        width: 34
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e502f9c4d210d10800000000000000
+      internalID: 2090001509187083874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_23
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 210
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97e63c5857dd1300800000000000000
+      internalID: 224572330942588827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_24
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 183
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa784ea6e5d1f7c0800000000000000
+      internalID: -4039212204031444313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_25
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 203
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f03f87583d77dd0800000000000000
+      internalID: -2488287698885603526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_26
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 199
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa1555e82c5d3de0800000000000000
+      internalID: -1351822982425273688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_27
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 192
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc5f7513beb9ad420800000000000000
+      internalID: 2655606364735796687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_28
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 116
+        width: 38
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a809a4c686f91220800000000000000
+      internalID: 2457266130392778915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_29
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 171
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 840a007307c6fb190800000000000000
+      internalID: -7944511988443340728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_30
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 168
+        width: 55
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9b9b8a56e753450800000000000000
+      internalID: 6067895048039152099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_31
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 186
+        width: 47
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3db6eb8e92bdc00800000000000000
+      internalID: 926380227958657964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_32
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 166
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af187d6935be1cff0800000000000000
+      internalID: -17474179287252486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_33
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 149
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dabbcdb01e263ce0800000000000000
+      internalID: -1425901582577583400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_34
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 150
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb1829a807d30210800000000000000
+      internalID: 1298117549810523116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_35
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 110
+        width: 30
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd2fd25e03d7e3f0800000000000000
+      internalID: -871495944399540752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_36
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 163
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bcf5a49250d41ae0800000000000000
+      internalID: -1579408516200399694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_37
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 164
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d5b77bf5e472fc0800000000000000
+      internalID: -3519758410759578315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_38
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 162
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e32740fa1e4a3190800000000000000
+      internalID: -7981981511953472539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_39
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 117
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8014df87bf2885420800000000000000
+      internalID: 2618987199894208776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_TheVortex_1_45_40
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 122
+        width: 56
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46c36e2436e474c0800000000000000
+      internalID: -4290551433186261426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Effect_TheVortex_1_45_0: 6973903411163786241
+      Effect_TheVortex_1_45_1: -4148036798248036525
+      Effect_TheVortex_1_45_10: -8953947075138899456
+      Effect_TheVortex_1_45_11: 426525164499166478
+      Effect_TheVortex_1_45_12: -3015884096348511072
+      Effect_TheVortex_1_45_13: 4929927362160486745
+      Effect_TheVortex_1_45_14: -1013009556747258222
+      Effect_TheVortex_1_45_15: -8479411367180121310
+      Effect_TheVortex_1_45_16: 3450700871343036952
+      Effect_TheVortex_1_45_17: 8662804419738209204
+      Effect_TheVortex_1_45_18: 4403957542622897785
+      Effect_TheVortex_1_45_19: -6911998171185905735
+      Effect_TheVortex_1_45_2: -3764047691403999911
+      Effect_TheVortex_1_45_20: -5782153982894155373
+      Effect_TheVortex_1_45_21: 5077778617054201012
+      Effect_TheVortex_1_45_22: 2090001509187083874
+      Effect_TheVortex_1_45_23: 224572330942588827
+      Effect_TheVortex_1_45_24: -4039212204031444313
+      Effect_TheVortex_1_45_25: -2488287698885603526
+      Effect_TheVortex_1_45_26: -1351822982425273688
+      Effect_TheVortex_1_45_27: 2655606364735796687
+      Effect_TheVortex_1_45_28: 2457266130392778915
+      Effect_TheVortex_1_45_29: -7944511988443340728
+      Effect_TheVortex_1_45_3: 5926481313657497662
+      Effect_TheVortex_1_45_30: 6067895048039152099
+      Effect_TheVortex_1_45_31: 926380227958657964
+      Effect_TheVortex_1_45_32: -17474179287252486
+      Effect_TheVortex_1_45_33: -1425901582577583400
+      Effect_TheVortex_1_45_34: 1298117549810523116
+      Effect_TheVortex_1_45_35: -871495944399540752
+      Effect_TheVortex_1_45_36: -1579408516200399694
+      Effect_TheVortex_1_45_37: -3519758410759578315
+      Effect_TheVortex_1_45_38: -7981981511953472539
+      Effect_TheVortex_1_45_39: 2618987199894208776
+      Effect_TheVortex_1_45_4: -4432929765206999119
+      Effect_TheVortex_1_45_40: -4290551433186261426
+      Effect_TheVortex_1_45_5: 7127006280957822311
+      Effect_TheVortex_1_45_6: 5900291346195063538
+      Effect_TheVortex_1_45_7: 8745081669688555364
+      Effect_TheVortex_1_45_8: -3221752469112446668
+      Effect_TheVortex_1_45_9: 3155078869741398007
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

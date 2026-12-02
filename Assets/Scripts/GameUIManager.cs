@@ -1,3 +1,4 @@
+using System;
 using DG.Tweening;
 using TMPro;
 using UnityEngine;
@@ -8,18 +9,23 @@ public class GameUIManager : MonoBehaviour
 {
     public static GameUIManager Instance { get; private set; }
 
-    [Header("Wave UI")]
-    [SerializeField] private TMP_Text waveCountText;
+    [Header("Timer UI")]
+    [SerializeField] private TMP_Text timerText;
+    [SerializeField] private TMP_Text finalTimeText;
+    [SerializeField] private TMP_Text recordTimeText;
 
     [Header("Panels")]
     [SerializeField] private GameObject pausePanel;
-    [SerializeField] private GameObject winPanel;
-    [SerializeField] private GameObject losePanel;
+    [SerializeField] private GameObject gameOverPanel;
 
     [Header("Pause Settings")]
     [SerializeField] private KeyCode pauseKey = KeyCode.Escape;
     private bool isPaused = false;
     private bool isGameOverTriggered = false;
+
+    private float elapsedTime = 0f;
+    private bool isTimerRunning = false;
+    private const string BestTimeKey = "BestSurvivalTime";
 
     private void Awake()
     {
@@ -33,14 +39,58 @@ public class GameUIManager : MonoBehaviour
         }
     }
 
+    private void Start()
+    {
+        elapsedTime = 0f;
+        isTimerRunning = false;
+
+        UpdateRecordUI();
+
+        if (timerText != null)
+        {
+            timerText.transform.localScale = Vector3.zero;
+            timerText.transform.DOScale(Vector3.one, 0.5f).SetEase(Ease.OutBack).SetUpdate(true);
+        }
+    }
+
+    public void StartTimer()
+    {
+        isTimerRunning = true;
+    }
+
     private void Update()
     {
+        if (isTimerRunning && !isPaused)
+        {
+            elapsedTime += Time.deltaTime;
+            UpdateTimerUI();
+        }
+
         if (Input.GetKeyDown(pauseKey))
         {
-            if ((winPanel == null || !winPanel.activeSelf) && (losePanel == null || !losePanel.activeSelf))
+            if (gameOverPanel == null || !gameOverPanel.activeSelf)
             {
                 TogglePause();
             }
+        }
+    }
+
+    private void UpdateTimerUI()
+    {
+        if (timerText != null)
+        {
+            TimeSpan timeSpan = TimeSpan.FromSeconds(elapsedTime);
+            timerText.text = timeSpan.ToString(@"mm\:ss\.ff");
+        }
+    }
+
+    private void UpdateRecordUI()
+    {
+        if (recordTimeText != null)
+        {
+            float bestTime = PlayerPrefs.GetFloat(BestTimeKey, 0f);
+            TimeSpan timeSpan = TimeSpan.FromSeconds(bestTime);
+            recordTimeText.text = "Best: " + timeSpan.ToString(@"mm\:ss\.ff");
         }
     }
 
@@ -51,11 +101,11 @@ public class GameUIManager : MonoBehaviour
 
         if (isPaused)
         {
-            AudioManager.Instance?.PauseBGM(); 
+            AudioManager.Instance?.PauseBGM();
         }
         else
         {
-            AudioManager.Instance?.ResumeBGM(); 
+            AudioManager.Instance?.ResumeBGM();
         }
 
         if (pausePanel != null)
@@ -72,44 +122,88 @@ public class GameUIManager : MonoBehaviour
         }
     }
 
-    public void UpdateWaveUI(int currentWave, int maxWaves)
-    {
-        if (waveCountText != null)
-        {
-            waveCountText.text = "Wave " + currentWave;
-        }
-    }
-
-    public void TriggerWin()
+    public void TriggerGameOver()
     {
         if (isGameOverTriggered) return;
         isGameOverTriggered = true;
+        isTimerRunning = false;
 
-        AudioManager.Instance?.StopBGM();    
-        AudioManager.Instance?.PlayWinSFX(); 
+        AudioManager.Instance?.StopBGM();
+        AudioManager.Instance?.PlayLoseSFX();
 
-        if (winPanel != null)
+        float currentBest = PlayerPrefs.GetFloat(BestTimeKey, 0f);
+        bool isNewRecord = elapsedTime > currentBest;
+
+        if (isNewRecord)
         {
-            winPanel.SetActive(true);
-            AnimatePanelIn(winPanel);
+            PlayerPrefs.SetFloat(BestTimeKey, elapsedTime);
+            PlayerPrefs.Save();
+        }
+
+        if (finalTimeText != null)
+        {
+            TimeSpan timeSpan = TimeSpan.FromSeconds(elapsedTime);
+            string recordMessage = isNewRecord ? "<color=yellow>NEW RECORD!</color>\n" : "";
+            finalTimeText.text = recordMessage + "Survived:" + timeSpan.ToString(@"mm\:ss\.ff");
+        }
+
+        if (recordTimeText != null)
+        {
+            float displayBest = isNewRecord ? elapsedTime : currentBest;
+            TimeSpan bestTimeSpan = TimeSpan.FromSeconds(displayBest);
+            recordTimeText.text = "Best: " + bestTimeSpan.ToString(@"mm\:ss\.ff");
+        }
+
+        if (finalTimeText != null)
+        {
+            finalTimeText.transform.localScale = Vector3.zero;
+            finalTimeText.transform.DOScale(Vector3.one, 0.4f).SetEase(Ease.OutBack).SetUpdate(true);
+        }
+
+        if (recordTimeText != null)
+        {
+            recordTimeText.transform.localScale = Vector3.one;
+        }
+
+        if (finalTimeText != null && recordTimeText != null)
+        {
+            finalTimeText.transform.DOKill();
+            finalTimeText.DOKill();
+            recordTimeText.transform.DOKill();
+            recordTimeText.DOKill();
+
+            Sequence textPulseSeq = DOTween.Sequence();
+
+            textPulseSeq.Append(DOTween.To(() => 1f, x => {
+                finalTimeText.transform.localScale = Vector3.one * x;
+                recordTimeText.transform.localScale = Vector3.one * x;
+            }, 1.12f, 0.6f).SetEase(Ease.InOutSine));
+
+            textPulseSeq.Join(finalTimeText.DOColor(new Color(0.85f, 0.92f, 1f), 0.6f).SetEase(Ease.InOutSine));
+            textPulseSeq.Join(recordTimeText.DOColor(new Color(0.85f, 0.92f, 1f), 0.6f).SetEase(Ease.InOutSine));
+
+            textPulseSeq.Append(DOTween.To(() => 1.12f, x => {
+                finalTimeText.transform.localScale = Vector3.one * x;
+                recordTimeText.transform.localScale = Vector3.one * x;
+            }, 1f, 0.6f).SetEase(Ease.InOutSine));
+
+            textPulseSeq.Join(finalTimeText.DOColor(Color.white, 0.6f).SetEase(Ease.InOutSine));
+            textPulseSeq.Join(recordTimeText.DOColor(Color.white, 0.6f).SetEase(Ease.InOutSine));
+
+            textPulseSeq.SetLoops(-1).SetUpdate(true);
+        }
+
+        if (gameOverPanel != null)
+        {
+            gameOverPanel.SetActive(true);
+            AnimatePanelIn(gameOverPanel);
         }
         Time.timeScale = 0f;
     }
 
     public void TriggerLose()
     {
-        if (isGameOverTriggered) return;
-        isGameOverTriggered = true;
-
-        AudioManager.Instance?.StopBGM();  
-        AudioManager.Instance?.PlayLoseSFX(); 
-
-        if (losePanel != null)
-        {
-            losePanel.SetActive(true);
-            AnimatePanelIn(losePanel);
-        }
-        Time.timeScale = 0f;
+        TriggerGameOver();
     }
 
     private void AnimatePanelIn(GameObject panel)
@@ -131,11 +225,21 @@ public class GameUIManager : MonoBehaviour
         foreach (var btn in panelButtons)
         {
             btn.transform.localScale = Vector3.one;
+
             btn.transform.DOScale(Vector3.one * 1.06f, 0.6f)
-                .SetEase(Ease.InOutSine)
                 .SetLoops(-1, LoopType.Yoyo)
+                .SetEase(Ease.InOutSine)
                 .SetUpdate(true)
                 .SetLink(btn.gameObject);
+
+            if (btn.TryGetComponent<Image>(out var btnImage))
+            {
+                btnImage.DOColor(new Color(0.85f, 0.92f, 1f), 0.6f)
+                    .SetLoops(-1, LoopType.Yoyo)
+                    .SetEase(Ease.InOutSine)
+                    .SetUpdate(true)
+                    .SetLink(btn.gameObject);
+            }
         }
 
         Image[] panelImages = panel.GetComponentsInChildren<Image>(true);
@@ -175,13 +279,24 @@ public class GameUIManager : MonoBehaviour
     public void OnPlayAgainClicked()
     {
         AudioManager.Instance?.PlayButtonSFX();
+        AudioManager.Instance?.StopBGM();
+
+        if (gameOverPanel != null) gameOverPanel.SetActive(false);
+        if (pausePanel != null) pausePanel.SetActive(false);
+
         Time.timeScale = 1f;
+
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
     public void OnMainMenuClicked(string mainMenuSceneName = "TitleScreen")
     {
         AudioManager.Instance?.PlayButtonSFX();
+        AudioManager.Instance?.StopBGM();
+
+        if (gameOverPanel != null) gameOverPanel.SetActive(false);
+        if (pausePanel != null) pausePanel.SetActive(false);
+
         Time.timeScale = 1f;
 
         if (string.IsNullOrEmpty(mainMenuSceneName))

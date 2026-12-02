@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6940cdda447048efa58605bd546f9920, type: 3}
+  m_Name: stars GIF 1
+  m_EditorClassIdentifier: GifForUnity::GifImporter.Gif
+  Frames:
+  - DelayInMs: 100
+    Sprite: {fileID: 21300000, guid: 427c5cb92db9c12498998e4bf317942a, type: 3}
+  - DelayInMs: 100
+    Sprite: {fileID: 21300000, guid: dbebaeba85d042b47b261fa961889481, type: 3}
+  - DelayInMs: 100
+    Sprite: {fileID: 21300000, guid: 4825c51747b81084f86d763e3238f9e3, type: 3}
+  - DelayInMs: 100
+    Sprite: {fileID: 21300000, guid: 3a34e7b4e852afc49aa90409a5075de0, type: 3}
+  - DelayInMs: 100
+    Sprite: {fileID: 21300000, guid: 8d07d09413419a84db2e3694ccfa99fe, type: 3}
+  - DelayInMs: 100
+    Sprite: {fileID: 21300000, guid: 12bd87f83f2ce7243b052276c6600cad, type: 3}
+  - DelayInMs: 100
+    Sprite: {fileID: 21300000, guid: 6515219bf2fefe94db065584e0eb41d7, type: 3}

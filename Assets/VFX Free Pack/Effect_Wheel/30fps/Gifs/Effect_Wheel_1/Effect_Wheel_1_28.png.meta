@@ -1,0 +1,572 @@
+fileFormatVersion: 2
+guid: f432cc1f81b56254f84846e191aeb8e8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8596930646311826911
+    second: Effect_Wheel_1_28_0
+  - first:
+      213: -5143878769069483968
+    second: Effect_Wheel_1_28_1
+  - first:
+      213: 6161564076904752176
+    second: Effect_Wheel_1_28_2
+  - first:
+      213: -7317265947510627992
+    second: Effect_Wheel_1_28_3
+  - first:
+      213: -7566430816154466829
+    second: Effect_Wheel_1_28_4
+  - first:
+      213: 3813975089930614013
+    second: Effect_Wheel_1_28_5
+  - first:
+      213: -8773480166379452925
+    second: Effect_Wheel_1_28_6
+  - first:
+      213: -2459482516827848142
+    second: Effect_Wheel_1_28_7
+  - first:
+      213: -4790432167468982487
+    second: Effect_Wheel_1_28_8
+  - first:
+      213: 5423081107618626087
+    second: Effect_Wheel_1_28_9
+  - first:
+      213: 5980284221316238773
+    second: Effect_Wheel_1_28_10
+  - first:
+      213: 8501024687687507369
+    second: Effect_Wheel_1_28_11
+  - first:
+      213: 6490382481044482680
+    second: Effect_Wheel_1_28_12
+  - first:
+      213: -5624968553916713210
+    second: Effect_Wheel_1_28_13
+  - first:
+      213: 6607024521742606740
+    second: Effect_Wheel_1_28_14
+  - first:
+      213: -5719129462932547266
+    second: Effect_Wheel_1_28_15
+  - first:
+      213: -8294628376225632767
+    second: Effect_Wheel_1_28_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Effect_Wheel_1_28_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 203
+        width: 74
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a0aeb202191b880800000000000000
+      internalID: -8596930646311826911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Wheel_1_28_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 207
+        width: 101
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04890f153854d98b0800000000000000
+      internalID: -5143878769069483968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Wheel_1_28_2
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 210
+        width: 58
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03427b0f1e5428550800000000000000
+      internalID: 6161564076904752176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Wheel_1_28_3
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 203
+        width: 66
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8612197a369d37a90800000000000000
+      internalID: -7317265947510627992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Wheel_1_28_4
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 186
+        width: 49
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f54b89e243aef690800000000000000
+      internalID: -7566430816154466829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Wheel_1_28_5
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 117
+        width: 72
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4b0811326fde430800000000000000
+      internalID: 3813975089930614013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Wheel_1_28_6
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 95
+        width: 66
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3068407c5465e3680800000000000000
+      internalID: -8773480166379452925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Wheel_1_28_7
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 150
+        width: 69
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232413d8ea92eddd0800000000000000
+      internalID: -2459482516827848142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Wheel_1_28_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 168
+        width: 85
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f18611357f48db0800000000000000
+      internalID: -4790432167468982487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Wheel_1_28_9
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 64
+        width: 45
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a7dbfd887a24b40800000000000000
+      internalID: 5423081107618626087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Wheel_1_28_10
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 40
+        width: 27
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd8d6b70dc3ef250800000000000000
+      internalID: 5980284221316238773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Wheel_1_28_11
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 19
+        width: 18
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad9070c9e4b9f570800000000000000
+      internalID: 8501024687687507369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Wheel_1_28_12
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 44
+        width: 102
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a231f9a78721a50800000000000000
+      internalID: 6490382481044482680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Wheel_1_28_13
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 85
+        width: 73
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6073d0f07e810f1b0800000000000000
+      internalID: -5624968553916713210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Wheel_1_28_14
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 93
+        width: 70
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49163c80ccdd0bb50800000000000000
+      internalID: 6607024521742606740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Wheel_1_28_15
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 6
+        width: 44
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e395f610e0291a0b0800000000000000
+      internalID: -5719129462932547266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Wheel_1_28_16
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 6
+        width: 107
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e223b407f83ec80800000000000000
+      internalID: -8294628376225632767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Effect_Wheel_1_28_0: -8596930646311826911
+      Effect_Wheel_1_28_1: -5143878769069483968
+      Effect_Wheel_1_28_10: 5980284221316238773
+      Effect_Wheel_1_28_11: 8501024687687507369
+      Effect_Wheel_1_28_12: 6490382481044482680
+      Effect_Wheel_1_28_13: -5624968553916713210
+      Effect_Wheel_1_28_14: 6607024521742606740
+      Effect_Wheel_1_28_15: -5719129462932547266
+      Effect_Wheel_1_28_16: -8294628376225632767
+      Effect_Wheel_1_28_2: 6161564076904752176
+      Effect_Wheel_1_28_3: -7317265947510627992
+      Effect_Wheel_1_28_4: -7566430816154466829
+      Effect_Wheel_1_28_5: 3813975089930614013
+      Effect_Wheel_1_28_6: -8773480166379452925
+      Effect_Wheel_1_28_7: -2459482516827848142
+      Effect_Wheel_1_28_8: -4790432167468982487
+      Effect_Wheel_1_28_9: 5423081107618626087
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

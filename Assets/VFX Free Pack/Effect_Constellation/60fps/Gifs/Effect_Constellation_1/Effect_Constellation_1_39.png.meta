@@ -1,0 +1,1144 @@
+fileFormatVersion: 2
+guid: 1e324756de27f534c80c6843f76dd1b4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -863429550841362125
+    second: Effect_Constellation_1_39_0
+  - first:
+      213: -7810765998865572521
+    second: Effect_Constellation_1_39_1
+  - first:
+      213: 2402956697165368190
+    second: Effect_Constellation_1_39_2
+  - first:
+      213: 7965068928382205988
+    second: Effect_Constellation_1_39_3
+  - first:
+      213: 8519659518242632588
+    second: Effect_Constellation_1_39_4
+  - first:
+      213: 1793775751332263215
+    second: Effect_Constellation_1_39_5
+  - first:
+      213: 4278490249032576028
+    second: Effect_Constellation_1_39_6
+  - first:
+      213: -4998956875292329433
+    second: Effect_Constellation_1_39_7
+  - first:
+      213: -7143467381993345444
+    second: Effect_Constellation_1_39_8
+  - first:
+      213: -4756482702342422416
+    second: Effect_Constellation_1_39_9
+  - first:
+      213: 5889164743674887726
+    second: Effect_Constellation_1_39_10
+  - first:
+      213: -1753385017251384236
+    second: Effect_Constellation_1_39_11
+  - first:
+      213: -169082018454632117
+    second: Effect_Constellation_1_39_12
+  - first:
+      213: -2648420015308853023
+    second: Effect_Constellation_1_39_13
+  - first:
+      213: -3832400394389939005
+    second: Effect_Constellation_1_39_14
+  - first:
+      213: -2284177435962569167
+    second: Effect_Constellation_1_39_15
+  - first:
+      213: -3354251152523162127
+    second: Effect_Constellation_1_39_16
+  - first:
+      213: -8048825958808892332
+    second: Effect_Constellation_1_39_17
+  - first:
+      213: -214294508894291893
+    second: Effect_Constellation_1_39_18
+  - first:
+      213: 3890353393907390492
+    second: Effect_Constellation_1_39_19
+  - first:
+      213: 8926585660710093408
+    second: Effect_Constellation_1_39_20
+  - first:
+      213: 1978574140216031418
+    second: Effect_Constellation_1_39_21
+  - first:
+      213: 3470563410757291029
+    second: Effect_Constellation_1_39_22
+  - first:
+      213: -4229243646226172379
+    second: Effect_Constellation_1_39_23
+  - first:
+      213: 3564206249277212251
+    second: Effect_Constellation_1_39_24
+  - first:
+      213: 8847798273647854294
+    second: Effect_Constellation_1_39_25
+  - first:
+      213: 8578179399916349125
+    second: Effect_Constellation_1_39_26
+  - first:
+      213: 7670893007147249613
+    second: Effect_Constellation_1_39_27
+  - first:
+      213: 1162425657774551052
+    second: Effect_Constellation_1_39_28
+  - first:
+      213: -4840142084629799471
+    second: Effect_Constellation_1_39_29
+  - first:
+      213: -4067954738305696860
+    second: Effect_Constellation_1_39_30
+  - first:
+      213: 7590507386319322093
+    second: Effect_Constellation_1_39_31
+  - first:
+      213: -2158986283834783861
+    second: Effect_Constellation_1_39_32
+  - first:
+      213: -6012167506337453597
+    second: Effect_Constellation_1_39_33
+  - first:
+      213: 183949109979796327
+    second: Effect_Constellation_1_39_34
+  - first:
+      213: -6274079258304119450
+    second: Effect_Constellation_1_39_35
+  - first:
+      213: -1648634443412826302
+    second: Effect_Constellation_1_39_36
+  - first:
+      213: -7795417640131874478
+    second: Effect_Constellation_1_39_37
+  - first:
+      213: 1854148837617450601
+    second: Effect_Constellation_1_39_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_0
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 283
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339868de56b7404f0800000000000000
+      internalID: -863429550841362125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_1
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 289
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d1bed05b59a9390800000000000000
+      internalID: -7810765998865572521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_2
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 161
+        width: 122
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b00397264095120800000000000000
+      internalID: 2402956697165368190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_3
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 249
+        width: 44
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42009b75dfb998e60800000000000000
+      internalID: 7965068928382205988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_4
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 274
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83b0285139eb3670800000000000000
+      internalID: 8519659518242632588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_5
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 252
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f257ed0ca85c4e810800000000000000
+      internalID: 1793775751332263215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_6
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 209
+        width: 48
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c2f8c8630406b30800000000000000
+      internalID: 4278490249032576028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_7
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 243
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a34b0253320aab0800000000000000
+      internalID: -4998956875292329433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_8
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 186
+        width: 65
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e62b7834e4ddc90800000000000000
+      internalID: -7143467381993345444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_9
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 205
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0700792ee249dfdb0800000000000000
+      internalID: -4756482702342422416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_10
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 188
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2efe7ad1248ab150800000000000000
+      internalID: 5889164743674887726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_11
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 221
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4543d3cdd99baa7e0800000000000000
+      internalID: -1753385017251384236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_12
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 188
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b490b10dccc47adf0800000000000000
+      internalID: -169082018454632117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_13
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 164
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e03b7b270cee3bd0800000000000000
+      internalID: -2648420015308853023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_14
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 177
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc125f652490dac0800000000000000
+      internalID: -3832400394389939005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_15
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 166
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e0d7d59b8fc40e0800000000000000
+      internalID: -2284177435962569167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_16
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 157
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd896e295e4371d0800000000000000
+      internalID: -3354251152523162127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_17
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 177
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45cc04a5f63dc4090800000000000000
+      internalID: -8048825958808892332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_18
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 155
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48f900974ca60df0800000000000000
+      internalID: -214294508894291893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_19
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 145
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18d59ebccf4df530800000000000000
+      internalID: 3890353393907390492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_20
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 136
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06288b30d5a91eb70800000000000000
+      internalID: 8926585660710093408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_21
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 88
+        width: 72
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8b95592be457b10800000000000000
+      internalID: 1978574140216031418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_22
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 135
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c08a4c80be92030800000000000000
+      internalID: 3470563410757291029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_23
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 107
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5267c1eaf45be45c0800000000000000
+      internalID: -4229243646226172379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_24
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 118
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56456223ba967130800000000000000
+      internalID: 3564206249277212251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_25
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 112
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d24819f6a1b9ca70800000000000000
+      internalID: 8847798273647854294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_26
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 123
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6669f07b0db0770800000000000000
+      internalID: 8578179399916349125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_27
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 65
+        width: 54
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf2a014c8c747a60800000000000000
+      internalID: 7670893007147249613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_28
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 90
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c00b3791af3c12010800000000000000
+      internalID: 1162425657774551052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_29
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 101
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ddd83f0b6c54dcb0800000000000000
+      internalID: -4840142084629799471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_30
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 44
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4abfbece7b8bb87c0800000000000000
+      internalID: -4067954738305696860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_31
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 63
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: debba8a6046e65960800000000000000
+      internalID: 7590507386319322093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_32
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 62
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b874615e96db902e0800000000000000
+      internalID: -2158986283834783861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_33
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 33
+        width: 49
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e92c9eb18d709ca0800000000000000
+      internalID: -6012167506337453597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_34
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 47
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763581dadb48d8200800000000000000
+      internalID: 183949109979796327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_35
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 21
+        width: 38
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66df224f72efde8a0800000000000000
+      internalID: -6274079258304119450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_36
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 5
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24797e365bfde19e0800000000000000
+      internalID: -1648634443412826302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_37
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 22
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251302c45fc11d390800000000000000
+      internalID: -7795417640131874478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Constellation_1_39_38
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 23
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e34ea4b824bb910800000000000000
+      internalID: 1854148837617450601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Effect_Constellation_1_39_0: -863429550841362125
+      Effect_Constellation_1_39_1: -7810765998865572521
+      Effect_Constellation_1_39_10: 5889164743674887726
+      Effect_Constellation_1_39_11: -1753385017251384236
+      Effect_Constellation_1_39_12: -169082018454632117
+      Effect_Constellation_1_39_13: -2648420015308853023
+      Effect_Constellation_1_39_14: -3832400394389939005
+      Effect_Constellation_1_39_15: -2284177435962569167
+      Effect_Constellation_1_39_16: -3354251152523162127
+      Effect_Constellation_1_39_17: -8048825958808892332
+      Effect_Constellation_1_39_18: -214294508894291893
+      Effect_Constellation_1_39_19: 3890353393907390492
+      Effect_Constellation_1_39_2: 2402956697165368190
+      Effect_Constellation_1_39_20: 8926585660710093408
+      Effect_Constellation_1_39_21: 1978574140216031418
+      Effect_Constellation_1_39_22: 3470563410757291029
+      Effect_Constellation_1_39_23: -4229243646226172379
+      Effect_Constellation_1_39_24: 3564206249277212251
+      Effect_Constellation_1_39_25: 8847798273647854294
+      Effect_Constellation_1_39_26: 8578179399916349125
+      Effect_Constellation_1_39_27: 7670893007147249613
+      Effect_Constellation_1_39_28: 1162425657774551052
+      Effect_Constellation_1_39_29: -4840142084629799471
+      Effect_Constellation_1_39_3: 7965068928382205988
+      Effect_Constellation_1_39_30: -4067954738305696860
+      Effect_Constellation_1_39_31: 7590507386319322093
+      Effect_Constellation_1_39_32: -2158986283834783861
+      Effect_Constellation_1_39_33: -6012167506337453597
+      Effect_Constellation_1_39_34: 183949109979796327
+      Effect_Constellation_1_39_35: -6274079258304119450
+      Effect_Constellation_1_39_36: -1648634443412826302
+      Effect_Constellation_1_39_37: -7795417640131874478
+      Effect_Constellation_1_39_38: 1854148837617450601
+      Effect_Constellation_1_39_4: 8519659518242632588
+      Effect_Constellation_1_39_5: 1793775751332263215
+      Effect_Constellation_1_39_6: 4278490249032576028
+      Effect_Constellation_1_39_7: -4998956875292329433
+      Effect_Constellation_1_39_8: -7143467381993345444
+      Effect_Constellation_1_39_9: -4756482702342422416
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

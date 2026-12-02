@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: 57df64bdd250f184cb894c0118f4d70a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8351583221466825924
+    second: Effect_Explosion_1_26_0
+  - first:
+      213: -8759605822160347292
+    second: Effect_Explosion_1_26_1
+  - first:
+      213: -153690526637784716
+    second: Effect_Explosion_1_26_2
+  - first:
+      213: -3785203637216427646
+    second: Effect_Explosion_1_26_3
+  - first:
+      213: -4482784513997003103
+    second: Effect_Explosion_1_26_4
+  - first:
+      213: -3175376416394847968
+    second: Effect_Explosion_1_26_5
+  - first:
+      213: -8180138728018468105
+    second: Effect_Explosion_1_26_6
+  - first:
+      213: -469150505415412830
+    second: Effect_Explosion_1_26_7
+  - first:
+      213: -5993339735533023580
+    second: Effect_Explosion_1_26_8
+  - first:
+      213: 1225897696170831829
+    second: Effect_Explosion_1_26_9
+  - first:
+      213: 8697772685693785832
+    second: Effect_Explosion_1_26_10
+  - first:
+      213: -8998622505352025326
+    second: Effect_Explosion_1_26_11
+  - first:
+      213: -6859178616462839287
+    second: Effect_Explosion_1_26_12
+  - first:
+      213: 4679450447644532778
+    second: Effect_Explosion_1_26_13
+  - first:
+      213: 4304700039829368170
+    second: Effect_Explosion_1_26_14
+  - first:
+      213: 8936852013946798581
+    second: Effect_Explosion_1_26_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Effect_Explosion_1_26_0
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 124
+        width: 348
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c484abf0b8c6e370800000000000000
+      internalID: 8351583221466825924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Explosion_1_26_1
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 380
+        width: 52
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f50b54ae0af6680800000000000000
+      internalID: -8759605822160347292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Explosion_1_26_2
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 407
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4718962c74bfdddf0800000000000000
+      internalID: -153690526637784716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Explosion_1_26_3
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 352
+        width: 99
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281c239c851487bc0800000000000000
+      internalID: -3785203637216427646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Explosion_1_26_4
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 242
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6269e3c33f9c1c0800000000000000
+      internalID: -4482784513997003103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Explosion_1_26_5
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 289
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029d1a029fbcee3d0800000000000000
+      internalID: -3175376416394847968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Explosion_1_26_6
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 127
+        width: 106
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f22b07ca2f4a7e80800000000000000
+      internalID: -8180138728018468105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Explosion_1_26_7
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 96
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3f48ad91e3d79f0800000000000000
+      internalID: -469150505415412830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Explosion_1_26_8
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 146
+        width: 65
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae025db34163dca0800000000000000
+      internalID: -5993339735533023580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Explosion_1_26_9
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 96
+        width: 52
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df6b37a573430110800000000000000
+      internalID: 1225897696170831829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Explosion_1_26_10
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 80
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e69fd3cc22b4b870800000000000000
+      internalID: 8697772685693785832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Explosion_1_26_11
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 102
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b28a412887e1380800000000000000
+      internalID: -8998622505352025326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Explosion_1_26_12
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 79
+        width: 46
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902f6cac36d4fc0a0800000000000000
+      internalID: -6859178616462839287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Explosion_1_26_13
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 105
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2025eba36fb0f040800000000000000
+      internalID: 4679450447644532778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Explosion_1_26_14
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 56
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6da3a201ed5dbb30800000000000000
+      internalID: 4304700039829368170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_Explosion_1_26_15
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 73
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f18885ae83160c70800000000000000
+      internalID: 8936852013946798581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Effect_Explosion_1_26_0: 8351583221466825924
+      Effect_Explosion_1_26_1: -8759605822160347292
+      Effect_Explosion_1_26_10: 8697772685693785832
+      Effect_Explosion_1_26_11: -8998622505352025326
+      Effect_Explosion_1_26_12: -6859178616462839287
+      Effect_Explosion_1_26_13: 4679450447644532778
+      Effect_Explosion_1_26_14: 4304700039829368170
+      Effect_Explosion_1_26_15: 8936852013946798581
+      Effect_Explosion_1_26_2: -153690526637784716
+      Effect_Explosion_1_26_3: -3785203637216427646
+      Effect_Explosion_1_26_4: -4482784513997003103
+      Effect_Explosion_1_26_5: -3175376416394847968
+      Effect_Explosion_1_26_6: -8180138728018468105
+      Effect_Explosion_1_26_7: -469150505415412830
+      Effect_Explosion_1_26_8: -5993339735533023580
+      Effect_Explosion_1_26_9: 1225897696170831829
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

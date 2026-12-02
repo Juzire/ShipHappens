@@ -1,0 +1,1118 @@
+fileFormatVersion: 2
+guid: 05988e656df40bc419b37487a06f8192
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6039840134196305846
+    second: Effect_DitheredFire_1_57_0
+  - first:
+      213: -4328017256080398386
+    second: Effect_DitheredFire_1_57_1
+  - first:
+      213: -7395102660299575920
+    second: Effect_DitheredFire_1_57_2
+  - first:
+      213: -639983516805607852
+    second: Effect_DitheredFire_1_57_3
+  - first:
+      213: 1099713394207808349
+    second: Effect_DitheredFire_1_57_4
+  - first:
+      213: 8875475446972013976
+    second: Effect_DitheredFire_1_57_5
+  - first:
+      213: 2129962463943652538
+    second: Effect_DitheredFire_1_57_6
+  - first:
+      213: -791400026518003981
+    second: Effect_DitheredFire_1_57_7
+  - first:
+      213: 6169394305390253897
+    second: Effect_DitheredFire_1_57_8
+  - first:
+      213: 7681867268210173963
+    second: Effect_DitheredFire_1_57_9
+  - first:
+      213: -5182166705353142778
+    second: Effect_DitheredFire_1_57_10
+  - first:
+      213: 741033928278572977
+    second: Effect_DitheredFire_1_57_11
+  - first:
+      213: 8735624447715917206
+    second: Effect_DitheredFire_1_57_12
+  - first:
+      213: 8600988675378569956
+    second: Effect_DitheredFire_1_57_13
+  - first:
+      213: 1069689182222596907
+    second: Effect_DitheredFire_1_57_14
+  - first:
+      213: -3118445045014936708
+    second: Effect_DitheredFire_1_57_15
+  - first:
+      213: 1975205058673437042
+    second: Effect_DitheredFire_1_57_16
+  - first:
+      213: 7797699281437187020
+    second: Effect_DitheredFire_1_57_17
+  - first:
+      213: 6407921852168827705
+    second: Effect_DitheredFire_1_57_18
+  - first:
+      213: -4629471975664678146
+    second: Effect_DitheredFire_1_57_19
+  - first:
+      213: 2562833385983865280
+    second: Effect_DitheredFire_1_57_20
+  - first:
+      213: 1893189355640593766
+    second: Effect_DitheredFire_1_57_21
+  - first:
+      213: -8218603934529292115
+    second: Effect_DitheredFire_1_57_22
+  - first:
+      213: 9045536009936587345
+    second: Effect_DitheredFire_1_57_23
+  - first:
+      213: 6771259818879596417
+    second: Effect_DitheredFire_1_57_24
+  - first:
+      213: 1133926957908242217
+    second: Effect_DitheredFire_1_57_25
+  - first:
+      213: -7218420419393839364
+    second: Effect_DitheredFire_1_57_26
+  - first:
+      213: 2066885630885848748
+    second: Effect_DitheredFire_1_57_27
+  - first:
+      213: -1205416272932191986
+    second: Effect_DitheredFire_1_57_28
+  - first:
+      213: -8643280344354973079
+    second: Effect_DitheredFire_1_57_29
+  - first:
+      213: -6194854345199269361
+    second: Effect_DitheredFire_1_57_30
+  - first:
+      213: 641089405904631608
+    second: Effect_DitheredFire_1_57_31
+  - first:
+      213: -5600583258356565489
+    second: Effect_DitheredFire_1_57_32
+  - first:
+      213: 5358568681937070218
+    second: Effect_DitheredFire_1_57_33
+  - first:
+      213: -1994274729103423501
+    second: Effect_DitheredFire_1_57_34
+  - first:
+      213: -7246919047904935552
+    second: Effect_DitheredFire_1_57_35
+  - first:
+      213: 125601615203889118
+    second: Effect_DitheredFire_1_57_36
+  - first:
+      213: 7509304912617472242
+    second: Effect_DitheredFire_1_57_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_0
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 230
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf1be20a92d1d350800000000000000
+      internalID: 6039840134196305846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_1
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 226
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec721958c3bcfe3c0800000000000000
+      internalID: -4328017256080398386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_2
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 222
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d2c47bf415f5990800000000000000
+      internalID: -7395102660299575920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_3
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 218
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e42bad1625e17f0800000000000000
+      internalID: -639983516805607852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_4
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 214
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5bde786187f24f00800000000000000
+      internalID: 1099713394207808349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_5
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 202
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89dd77d05e50c2b70800000000000000
+      internalID: 8875475446972013976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_6
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 202
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4f64073952f8d10800000000000000
+      internalID: 2129962463943652538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_7
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 194
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fed8207ed16405f0800000000000000
+      internalID: -791400026518003981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_8
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 206
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9479a141f671e9550800000000000000
+      internalID: 6169394305390253897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_9
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 198
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b082e5584997b9a60800000000000000
+      internalID: 7681867268210173963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_10
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 186
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ec19876de3518b0800000000000000
+      internalID: -5182166705353142778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_11
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 198
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf7e8d7e6ea84a00800000000000000
+      internalID: 741033928278572977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_12
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 206
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d3351e62c2b3970800000000000000
+      internalID: 8735624447715917206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_13
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2e81951a9dc5770800000000000000
+      internalID: 8600988675378569956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_14
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 190
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2bb47ec4ac48de00800000000000000
+      internalID: 1069689182222596907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_15
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 166
+        width: 50
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73ce48f0ce09b4d0800000000000000
+      internalID: -3118445045014936708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_16
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 166
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279e8c82986596b10800000000000000
+      internalID: 1975205058673437042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_17
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 194
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbd167be2ef63c60800000000000000
+      internalID: 7797699281437187020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_18
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 194
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9337cf259f28de850800000000000000
+      internalID: 6407921852168827705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_19
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 178
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa81e024cfc0cfb0800000000000000
+      internalID: -4629471975664678146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_20
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 190
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c17416d263019320800000000000000
+      internalID: 2562833385983865280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_21
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 170
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d128b30b5f54a10800000000000000
+      internalID: 1893189355640593766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_22
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 186
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da8f0ccf347a1fd80800000000000000
+      internalID: -8218603934529292115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_23
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 174
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a46436313388d70800000000000000
+      internalID: 9045536009936587345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_24
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 182
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187b13afde858fd50800000000000000
+      internalID: 6771259818879596417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_25
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 174
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f2c577f848cbf00800000000000000
+      internalID: 1133926957908242217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_26
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 158
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe9a969fd403db90800000000000000
+      internalID: -7218420419393839364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_27
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 170
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca66f4cc78d0fac10800000000000000
+      internalID: 2066885630885848748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_28
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 174
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e01c66d4940854fe0800000000000000
+      internalID: -1205416272932191986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_29
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 170
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a1b942256ec0880800000000000000
+      internalID: -8643280344354973079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_30
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 174
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0acc177bc4770aa0800000000000000
+      internalID: -6194854345199269361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_31
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 170
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83736340b6b95e800800000000000000
+      internalID: 641089405904631608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_32
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 182
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a38ae133bb642b0800000000000000
+      internalID: -5600583258356565489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_33
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 174
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a88646743d57d5a40800000000000000
+      internalID: 5358568681937070218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_34
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 174
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f7804333b9e254e0800000000000000
+      internalID: -1994274729103423501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_35
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 170
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0814d919585cd6b90800000000000000
+      internalID: -7246919047904935552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_36
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 138
+        width: 18
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf6179e00a3eb100800000000000000
+      internalID: 125601615203889118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_DitheredFire_1_57_37
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 2
+        width: 514
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f009a23809663860800000000000000
+      internalID: 7509304912617472242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Effect_DitheredFire_1_57_0: 6039840134196305846
+      Effect_DitheredFire_1_57_1: -4328017256080398386
+      Effect_DitheredFire_1_57_10: -5182166705353142778
+      Effect_DitheredFire_1_57_11: 741033928278572977
+      Effect_DitheredFire_1_57_12: 8735624447715917206
+      Effect_DitheredFire_1_57_13: 8600988675378569956
+      Effect_DitheredFire_1_57_14: 1069689182222596907
+      Effect_DitheredFire_1_57_15: -3118445045014936708
+      Effect_DitheredFire_1_57_16: 1975205058673437042
+      Effect_DitheredFire_1_57_17: 7797699281437187020
+      Effect_DitheredFire_1_57_18: 6407921852168827705
+      Effect_DitheredFire_1_57_19: -4629471975664678146
+      Effect_DitheredFire_1_57_2: -7395102660299575920
+      Effect_DitheredFire_1_57_20: 2562833385983865280
+      Effect_DitheredFire_1_57_21: 1893189355640593766
+      Effect_DitheredFire_1_57_22: -8218603934529292115
+      Effect_DitheredFire_1_57_23: 9045536009936587345
+      Effect_DitheredFire_1_57_24: 6771259818879596417
+      Effect_DitheredFire_1_57_25: 1133926957908242217
+      Effect_DitheredFire_1_57_26: -7218420419393839364
+      Effect_DitheredFire_1_57_27: 2066885630885848748
+      Effect_DitheredFire_1_57_28: -1205416272932191986
+      Effect_DitheredFire_1_57_29: -8643280344354973079
+      Effect_DitheredFire_1_57_3: -639983516805607852
+      Effect_DitheredFire_1_57_30: -6194854345199269361
+      Effect_DitheredFire_1_57_31: 641089405904631608
+      Effect_DitheredFire_1_57_32: -5600583258356565489
+      Effect_DitheredFire_1_57_33: 5358568681937070218
+      Effect_DitheredFire_1_57_34: -1994274729103423501
+      Effect_DitheredFire_1_57_35: -7246919047904935552
+      Effect_DitheredFire_1_57_36: 125601615203889118
+      Effect_DitheredFire_1_57_37: 7509304912617472242
+      Effect_DitheredFire_1_57_4: 1099713394207808349
+      Effect_DitheredFire_1_57_5: 8875475446972013976
+      Effect_DitheredFire_1_57_6: 2129962463943652538
+      Effect_DitheredFire_1_57_7: -791400026518003981
+      Effect_DitheredFire_1_57_8: 6169394305390253897
+      Effect_DitheredFire_1_57_9: 7681867268210173963
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

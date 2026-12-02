@@ -28,7 +28,6 @@ public class PlayerController : MonoBehaviour
 
     [Header("Shield Settings")]
     [SerializeField] private GameObject shieldVisual;
-    [SerializeField] private float shieldDuration = 2f;
     [SerializeField] private float shieldScaleMultiplier = 1.5f;
     private bool isShieldActive = false;
     private Vector3 originalShieldScale = Vector3.one;
@@ -47,6 +46,7 @@ public class PlayerController : MonoBehaviour
 
     private Vector2 moveInput;
     private bool isDashing = false;
+    private bool isDead = false;
 
     public System.Action<Vector2> OnMoveInputUpdated;
     public System.Action OnPlayerHit;
@@ -88,10 +88,6 @@ public class PlayerController : MonoBehaviour
 
         UpdateUI();
 
-        float clampedX = Mathf.Clamp(transform.position.x, -boundX, boundX);
-        float clampedY = Mathf.Clamp(transform.position.y, -boundY, boundY);
-        transform.position = new Vector3(clampedX, clampedY, 0f);
-
         if (isDashing) return;
 
         switch (currentPlayMode)
@@ -114,7 +110,31 @@ public class PlayerController : MonoBehaviour
 
         if (rb != null)
         {
-            rb.linearVelocity = moveInput * moveSpeed;
+            Vector2 targetVelocity = moveInput * moveSpeed;
+            Vector2 nextPosition = rb.position + targetVelocity * Time.fixedDeltaTime;
+
+            if (Camera.main != null && spriteRenderer != null)
+            {
+                Camera cam = Camera.main;
+                float vertExtent = cam.orthographicSize;
+                float horzExtent = vertExtent * cam.aspect;
+                float padding = 0.8f;
+
+                float minX = cam.transform.position.x - horzExtent + spriteRenderer.bounds.extents.x + padding;
+                float maxX = cam.transform.position.x + horzExtent - spriteRenderer.bounds.extents.x - padding;
+                float minY = cam.transform.position.y - vertExtent + spriteRenderer.bounds.extents.y + padding;
+                float maxY = cam.transform.position.y + vertExtent - spriteRenderer.bounds.extents.y - padding;
+
+                nextPosition.x = Mathf.Clamp(nextPosition.x, minX, maxX);
+                nextPosition.y = Mathf.Clamp(nextPosition.y, minY, maxY);
+            }
+            else
+            {
+                nextPosition.x = Mathf.Clamp(nextPosition.x, -boundX, boundX);
+                nextPosition.y = Mathf.Clamp(nextPosition.y, -boundY, boundY);
+            }
+
+            rb.MovePosition(nextPosition);
         }
     }
 
@@ -197,9 +217,7 @@ public class PlayerController : MonoBehaviour
 
     public void ActivateShieldPickup()
     {
-        if (isShieldActive) return;
         isShieldActive = true;
-
         AudioManager.Instance?.PlayOrbSFX();
 
         if (shieldVisual != null)
@@ -219,49 +237,61 @@ public class PlayerController : MonoBehaviour
             shieldJuiceSeq.Append(shieldVisual.transform.DOScale(targetScale, 0.1f));
             shieldJuiceSeq.Append(shieldVisual.transform.DOScale(targetScale * 1.08f, 0.6f).SetEase(Ease.InOutSine).SetLoops(-1, LoopType.Yoyo));
         }
+    }
 
-        DOVirtual.DelayedCall(shieldDuration, () =>
-        {
-            if (shieldVisual != null)
-            {
-                shieldVisual.transform.DOKill();
-
-                Sequence shieldExitSeq = DOTween.Sequence();
-                shieldExitSeq.Append(shieldVisual.transform.DOScale(Vector3.zero, 0.18f).SetEase(Ease.InBack));
-                shieldExitSeq.Join(shieldVisual.transform.DORotate(new Vector3(0f, 0f, 180f), 0.18f, RotateMode.LocalAxisAdd));
-                shieldExitSeq.OnComplete(() =>
-                {
-                    shieldVisual.SetActive(false);
-                });
-            }
-            isShieldActive = false;
-        });
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        HandleHazardHit(other.gameObject);
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.GetComponent<HazardMover>() != null || collision.gameObject.CompareTag("Hazard"))
+        HandleHazardHit(collision.gameObject);
+    }
+
+    public void HandleHazardHit(GameObject hazardObj, int incomingDamage = 1)
+    {
+        if (hazardObj == null) return;
+
+        if (!hazardObj.activeInHierarchy) return;
+
+        if (hazardObj.GetComponent<HazardMover>() != null || hazardObj.CompareTag("Hazard"))
         {
             if (isInvulnerable)
             {
-                Destroy(collision.gameObject);
+                Destroy(hazardObj);
                 return;
             }
 
-            if (!isShieldActive)
+            Camera.main.transform.DOShakePosition(0.2f, 0.3f, 15, 90f, false, true);
+
+            if (isShieldActive)
             {
-                TakeDamage(1);
-                StartCoroutine(InvulnerabilityRoutine());
-                Destroy(collision.gameObject);
-            }
-            else
-            {
+                isShieldActive = false;
+                AudioManager.Instance?.PlayHitSFX();
+
                 if (shieldVisual != null)
                 {
-                    shieldVisual.transform.DOPunchScale(Vector3.one * 0.25f, 0.2f, 10, 1f);
+                    shieldVisual.transform.DOKill();
+                    Sequence shieldBreakSeq = DOTween.Sequence();
+                    shieldBreakSeq.Append(shieldVisual.transform.DOScale(Vector3.zero, 0.18f).SetEase(Ease.InBack));
+                    shieldBreakSeq.OnComplete(() =>
+                    {
+                        shieldVisual.SetActive(false);
+                    });
                 }
-                Destroy(collision.gameObject);
+
+                hazardObj.SetActive(false);
+                Destroy(hazardObj);
+                
+                StartCoroutine(InvulnerabilityRoutine());
+                return; 
             }
+
+            TakeDamage(incomingDamage);
+            StartCoroutine(InvulnerabilityRoutine());
+            hazardObj.SetActive(false);
+            Destroy(hazardObj);
         }
     }
 
@@ -335,6 +365,9 @@ public class PlayerController : MonoBehaviour
 
     private void Die()
     {
+        if (isDead) return;
+        isDead = true;
+
         if (rb != null)
         {
             rb.linearVelocity = Vector2.zero;

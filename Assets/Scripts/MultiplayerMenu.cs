@@ -12,7 +12,7 @@ public class MultiplayerMenu : MonoBehaviour
     [SerializeField] private RectTransform titleLogo;
     [SerializeField] private RectTransform[] menuButtons;
 
-    [Header("UI Displays (Optional)")]
+    [Header("UI Displays")]
     [SerializeField] private TMP_Text statusText;
 
     [Header("Audio Settings")]

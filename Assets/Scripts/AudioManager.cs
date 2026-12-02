@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using DG.Tweening;
 
 public class AudioManager : MonoBehaviour
@@ -11,6 +12,9 @@ public class AudioManager : MonoBehaviour
 
     [Header("Background Music Clips")]
     [SerializeField] private AudioClip gameplayBGM;
+
+    [Header("Scene Settings")]
+    [SerializeField] private string mainSceneName = "TitleScreen";
 
     [Header("Sound Effect Clips")]
     [SerializeField] private AudioClip buttonClickSFX;
@@ -25,6 +29,8 @@ public class AudioManager : MonoBehaviour
     [Range(0f, 1f)][SerializeField] private float defaultBgmVolume = 0.75f;
     [Range(0f, 1f)][SerializeField] private float defaultSfxVolume = 1f;
 
+    private bool isGameplayStarted = false; 
+
     private void Awake()
     {
         if (Instance == null)
@@ -35,6 +41,31 @@ public class AudioManager : MonoBehaviour
         else
         {
             Destroy(gameObject);
+            return;
+        }
+    }
+
+    private void OnEnable()
+    {
+        SceneManager.sceneLoaded += OnSceneLoaded;
+    }
+
+    private void OnDisable()
+    {
+        SceneManager.sceneLoaded -= OnSceneLoaded;
+    }
+
+    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        if (scene.name != mainSceneName)
+        {
+            isGameplayStarted = false; 
+            StopBGM();
+        }
+        else
+        {
+            isGameplayStarted = false;
+            StopBGM();
         }
     }
 
@@ -46,14 +77,32 @@ public class AudioManager : MonoBehaviour
         }
     }
 
-    public void PlayGameplayBGM()
+    public void StartGameplayBGM()
     {
+        isGameplayStarted = true;
+
         if (bgmSource != null && gameplayBGM != null)
         {
             bgmSource.volume = defaultBgmVolume;
             bgmSource.clip = gameplayBGM;
             bgmSource.loop = true;
             bgmSource.Play();
+        }
+    }
+
+    public void PlayGameplayBGM()
+    {
+        if (!isGameplayStarted) return;
+
+        if (bgmSource != null && gameplayBGM != null)
+        {
+            if (bgmSource.clip != gameplayBGM || !bgmSource.isPlaying)
+            {
+                bgmSource.volume = defaultBgmVolume;
+                bgmSource.clip = gameplayBGM;
+                bgmSource.loop = true;
+                bgmSource.Play();
+            }
         }
     }
 
@@ -75,7 +124,7 @@ public class AudioManager : MonoBehaviour
 
     public void ResumeBGM()
     {
-        if (bgmSource != null && !bgmSource.isPlaying)
+        if (isGameplayStarted && bgmSource != null && !bgmSource.isPlaying)
         {
             bgmSource.UnPause();
         }

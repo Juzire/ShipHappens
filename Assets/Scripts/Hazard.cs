@@ -2,11 +2,30 @@ using UnityEngine;
 
 public class Hazard : MonoBehaviour
 {
-    [SerializeField] private int damageAmount = 1;
+    public enum HazardType { Asteroid, Meteor, Laser }
+
+    [Header("Hazard Classification")]
+    [SerializeField] private HazardType hazardType = HazardType.Asteroid;
+
+    [Header("Damage Settings")]
+    [SerializeField] private int customDamage = 1;
+
+    private int GetDamageAmount()
+    {
+        switch (hazardType)
+        {
+            case HazardType.Asteroid: return 2;  
+            case HazardType.Meteor: return 4;
+            case HazardType.Laser: return 6; 
+            default: return customDamage;
+        }
+    }
+
     private void OnTriggerEnter2D(Collider2D collision)
     {
         CheckCollision(collision.gameObject);
     }
+
     private void OnCollisionEnter2D(Collision2D collision)
     {
         CheckCollision(collision.gameObject);
@@ -19,10 +38,13 @@ public class Hazard : MonoBehaviour
             PlayerController player = hitObject.GetComponent<PlayerController>();
             if (player != null)
             {
-                player.TakeDamage(damageAmount);
+                int finalDamage = GetDamageAmount();
+                player.HandleHazardHit(gameObject, finalDamage);
             }
-
-            Destroy(gameObject);
+            else
+            {
+                Destroy(gameObject);
+            }
         }
     }
 }

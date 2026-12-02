@@ -1,0 +1,832 @@
+fileFormatVersion: 2
+guid: bab1e0e3e46841b42bc9ce75232e34bf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1503846364120782014
+    second: Effect_SmallHit_1_18_0
+  - first:
+      213: 4289225257764027633
+    second: Effect_SmallHit_1_18_1
+  - first:
+      213: -6882352410189555419
+    second: Effect_SmallHit_1_18_2
+  - first:
+      213: -6483985502964752451
+    second: Effect_SmallHit_1_18_3
+  - first:
+      213: -5918074992150132903
+    second: Effect_SmallHit_1_18_4
+  - first:
+      213: 3026613840457119598
+    second: Effect_SmallHit_1_18_5
+  - first:
+      213: -2419037553388344058
+    second: Effect_SmallHit_1_18_6
+  - first:
+      213: -1746582513000581831
+    second: Effect_SmallHit_1_18_7
+  - first:
+      213: 8220096316469451194
+    second: Effect_SmallHit_1_18_8
+  - first:
+      213: -3352201438330680000
+    second: Effect_SmallHit_1_18_9
+  - first:
+      213: 1151065034530908975
+    second: Effect_SmallHit_1_18_10
+  - first:
+      213: 6078049237362875678
+    second: Effect_SmallHit_1_18_11
+  - first:
+      213: -104585534959513223
+    second: Effect_SmallHit_1_18_12
+  - first:
+      213: 5475849863727681939
+    second: Effect_SmallHit_1_18_13
+  - first:
+      213: 4047277138659588015
+    second: Effect_SmallHit_1_18_14
+  - first:
+      213: 4018486660456634239
+    second: Effect_SmallHit_1_18_15
+  - first:
+      213: -4394066742994753983
+    second: Effect_SmallHit_1_18_16
+  - first:
+      213: 5324186728724147647
+    second: Effect_SmallHit_1_18_17
+  - first:
+      213: -1816394417018498816
+    second: Effect_SmallHit_1_18_18
+  - first:
+      213: -4688716017535900729
+    second: Effect_SmallHit_1_18_19
+  - first:
+      213: -1463198787861944035
+    second: Effect_SmallHit_1_18_20
+  - first:
+      213: 4580552477272625283
+    second: Effect_SmallHit_1_18_21
+  - first:
+      213: -7724841840119484782
+    second: Effect_SmallHit_1_18_22
+  - first:
+      213: 1663183120983703831
+    second: Effect_SmallHit_1_18_23
+  - first:
+      213: 7450207111502209120
+    second: Effect_SmallHit_1_18_24
+  - first:
+      213: -7611397973654379869
+    second: Effect_SmallHit_1_18_25
+  - first:
+      213: 8678481382942236387
+    second: Effect_SmallHit_1_18_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_0
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 341
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b61d513b3412be0800000000000000
+      internalID: -1503846364120782014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_1
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 333
+        width: 18
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc78aa85a3668b30800000000000000
+      internalID: 4289225257764027633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_2
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 299
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529199b72f8fc70a0800000000000000
+      internalID: -6882352410189555419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_3
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 247
+        width: 72
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbfd007e9814406a0800000000000000
+      internalID: -6483985502964752451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_4
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 259
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957c4c26626cedda0800000000000000
+      internalID: -5918074992150132903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_5
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 267
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e673ab09041b00a20800000000000000
+      internalID: 3026613840457119598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_6
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 239
+        width: 36
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d25fb692add6ed0800000000000000
+      internalID: -2419037553388344058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_7
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 247
+        width: 38
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935f0bd4574e2c7e0800000000000000
+      internalID: -1746582513000581831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_8
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 215
+        width: 36
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab998a24c06a31270800000000000000
+      internalID: 8220096316469451194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_9
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 191
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d0fb47d869a71d0800000000000000
+      internalID: -3352201438330680000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_10
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 209
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b6690ec8769ff00800000000000000
+      internalID: 1151065034530908975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_11
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 201
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d19581491995450800000000000000
+      internalID: 6078049237362875678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_12
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 165
+        width: 12
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971181492007c8ef0800000000000000
+      internalID: -104585534959513223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_13
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 183
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3911cd250702efb40800000000000000
+      internalID: 5475849863727681939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_14
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 199
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa73d5d3d11da2830800000000000000
+      internalID: 4047277138659588015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_15
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 147
+        width: 30
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77d92ba35884c730800000000000000
+      internalID: 4018486660456634239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_16
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 169
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146a078f3932503c0800000000000000
+      internalID: -4394066742994753983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 157
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbda37bfe9f43e940800000000000000
+      internalID: 5324186728724147647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_18
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 139
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0011c91c6eedac6e0800000000000000
+      internalID: -1816394417018498816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_19
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 117
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3a61abf955eeeb0800000000000000
+      internalID: -4688716017535900729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_20
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 111
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19e4bd647ca1bbe0800000000000000
+      internalID: -1463198787861944035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_21
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 139
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380ded29534619f30800000000000000
+      internalID: 4580552477272625283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_22
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 123
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e6a9d3649dbc490800000000000000
+      internalID: -7724841840119484782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_23
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 73
+        width: 16
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711c8a29c30d41710800000000000000
+      internalID: 1663183120983703831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_24
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 99
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060ad2025e3746760800000000000000
+      internalID: 7450207111502209120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_25
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 93
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2e330bed1ee5690800000000000000
+      internalID: -7611397973654379869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Effect_SmallHit_1_18_26
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 35
+        width: 18
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eedc1456d8207870800000000000000
+      internalID: 8678481382942236387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Effect_SmallHit_1_18_0: -1503846364120782014
+      Effect_SmallHit_1_18_1: 4289225257764027633
+      Effect_SmallHit_1_18_10: 1151065034530908975
+      Effect_SmallHit_1_18_11: 6078049237362875678
+      Effect_SmallHit_1_18_12: -104585534959513223
+      Effect_SmallHit_1_18_13: 5475849863727681939
+      Effect_SmallHit_1_18_14: 4047277138659588015
+      Effect_SmallHit_1_18_15: 4018486660456634239
+      Effect_SmallHit_1_18_16: -4394066742994753983
+      Effect_SmallHit_1_18_17: 5324186728724147647
+      Effect_SmallHit_1_18_18: -1816394417018498816
+      Effect_SmallHit_1_18_19: -4688716017535900729
+      Effect_SmallHit_1_18_2: -6882352410189555419
+      Effect_SmallHit_1_18_20: -1463198787861944035
+      Effect_SmallHit_1_18_21: 4580552477272625283
+      Effect_SmallHit_1_18_22: -7724841840119484782
+      Effect_SmallHit_1_18_23: 1663183120983703831
+      Effect_SmallHit_1_18_24: 7450207111502209120
+      Effect_SmallHit_1_18_25: -7611397973654379869
+      Effect_SmallHit_1_18_26: 8678481382942236387
+      Effect_SmallHit_1_18_3: -6483985502964752451
+      Effect_SmallHit_1_18_4: -5918074992150132903
+      Effect_SmallHit_1_18_5: 3026613840457119598
+      Effect_SmallHit_1_18_6: -2419037553388344058
+      Effect_SmallHit_1_18_7: -1746582513000581831
+      Effect_SmallHit_1_18_8: 8220096316469451194
+      Effect_SmallHit_1_18_9: -3352201438330680000
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

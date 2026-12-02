@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class HazardAnimation : MonoBehaviour
 {
-    [Header("Base Scale (Match your prefab's normal size)")]
+    [Header("Base Scale")]
     [SerializeField] private Vector3 baseScale = Vector3.one;
 
     [Header("Movement Visual Juice")]
